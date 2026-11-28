@@ -38,14 +38,19 @@ In the newest version of the project with the added difficulties feature branch,
 Base Features
 
 [x] Working pong paddle that user can move 
+ 
 [x] Moving ball that collides with the user pong paddle 
+
 [x] Opposing paddle that moves up and down based on the ball position with a slight delay
+
 [x] A score system and a working game where the ball position and speed resets after a point is scored
 
 Additional Features
 
 [x] The addition of an easy, medium, hard, and hardcore difficulty, where each difficulty has larger ball speed increases and a shorter delay for the opposing paddle
+
 [ ] Random ball speed mode where every time the ball is hit it has a random speed
+
 [ ] A mode where the user controls reverse every time they hit the ball
 
 # Flowchart
