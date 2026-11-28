@@ -6,6 +6,8 @@ var playerScore = 0
 var computerScore = 0
 var speed = 300
 var playerWon = false
+var acc = 100
+var computerDelay = 5
 
 # declares and intializes several variables,
 # such as playerScore and speed, which need to be global

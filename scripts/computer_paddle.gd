@@ -1,11 +1,10 @@
 extends CharacterBody2D
 
-
-const SPEED = 350.0
 @onready var ball = %Ball
+
 func _physics_process(delta: float) -> void:
 	
-	velocity.y = abs(ball.velocity.y - 3)
+	velocity.y = abs(ball.velocity.y - Global.computerDelay)
 	# makes the computer paddle follow the ball
 	# by giving it a slightly different magnitude of y velocity
 	# in order to make it possible for it to miss

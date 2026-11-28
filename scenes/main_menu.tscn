@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://o3qi3adnt8cd"]
+
+[ext_resource type="Script" uid="uid://dlhyugv1w640n" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="Script" uid="uid://lgjy6l5qebt3" path="res://scripts/title.gd" id="2_ekxnf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2kfvo"]
+bg_color = Color(1, 0, 0.23921569, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ue7ol"]
+bg_color = Color(0.7241777, 0.5824071, 0.119795986, 1)
+
+[node name="Main Menu" type="Control" unique_id=1204040055]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l6cm7")
+
+[node name="Play Button" type="Button" parent="." unique_id=1417440612]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 501.0
+offset_top = 249.0
+offset_right = 651.0
+offset_bottom = 399.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_2kfvo")
+text = "Play
+"
+
+[node name="Difficulty Button" type="OptionButton" parent="." unique_id=544428054]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 368.0
+offset_top = 240.0
+offset_right = 408.0
+offset_bottom = 260.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_ue7ol")
+selected = 1
+item_count = 4
+popup/item_0/text = "Easy"
+popup/item_0/id = 0
+popup/item_1/text = "Medium"
+popup/item_1/id = 1
+popup/item_2/text = "Hard"
+popup/item_2/id = 2
+popup/item_3/text = "Hardcore"
+popup/item_3/id = 3
+
+[node name="Main Menu Background" type="ColorRect" parent="." unique_id=1167312320]
+z_index = -1
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+color = Color(0.16862746, 1, 1, 1)
+
+[node name="Title" type="Label" parent="." unique_id=1689188002]
+layout_mode = 0
+offset_left = 327.0
+offset_top = 56.0
+offset_right = 854.0
+offset_bottom = 159.0
+theme_override_font_sizes/font_size = 75
+text = "Ultimate Pong"
+script = ExtResource("2_ekxnf")
+
+[connection signal="pressed" from="Play Button" to="." method="_on_play_button_pressed"]

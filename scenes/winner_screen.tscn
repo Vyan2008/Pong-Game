@@ -9,3 +9,10 @@ offset_right = 40.0
 offset_bottom = 23.0
 theme_override_font_sizes/font_size = 50
 script = ExtResource("1_mm6lb")
+
+[node name="Winner Background" type="ColorRect" parent="." unique_id=806810577]
+z_index = -1
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+color = Color(1, 0.5568628, 0.2509804, 1)

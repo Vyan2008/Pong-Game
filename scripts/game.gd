@@ -5,6 +5,8 @@ extends Node2D
 @onready var ball = %Ball
 
 func _ready() -> void:
+	Global.ongoingGame = true
+	Global.gameOn = false
 	Global.playerWon = false
 	computerPaddle.global_position = Vector2(0, 0)
 	computerPaddle.velocity = Vector2(0, 0)
