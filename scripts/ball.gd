@@ -1,6 +1,5 @@
 extends CharacterBody2D
 
-const ACC = 100
 var velocityB = 0
 @onready var computerPaddle = %"Computer Paddle"
 @onready var playerPaddle = %"Player Paddle"
@@ -11,7 +10,7 @@ func _physics_process(delta: float) -> void:
 	# own built in physics engine.
 	move_and_slide()
 	if (get_slide_collision_count() > 0) :	
-		Global.speed += ACC
+		Global.speed += Global.acc
 		velocity = velocityB.bounce(get_slide_collision(0)
 		.get_normal())
 		velocity.y = (global_position.y 
