@@ -27,13 +27,18 @@ In Godot, select Import, then navigate to the “Working Pong Game” folder you
 
 Examples of Input and Output 
 
-Click on play button: Scene changes to Pong
 Down arrow is pressed: Player paddle moves down
 Up arrow is pressed: Player paddle moves up
 
+<img width="1470" height="956" alt="Screenshot 2026-11-28 at 5 57 41 PM" src="https://github.com/user-attachments/assets/c0dd69df-31fb-426e-aa17-12096b8bdb71" />
+
 # How it works
 The main scene the project uses, the game scene, contains the player paddle, computer paddle, ball, and label. Each object has their own attached script, the game scene has its own script, and there is also a global script used so that different object-attached scripts can each access global variables. The player paddle takes the up and down arrow keys as input from the player. When the paddle first moves at the beginning of a round, the ball begins moving. The ball's velocity in a specific direction is inverted whenever it collides with either a ceiling or paddle. The difference between the ball's center y position and the colliding paddle's center y position determines the ball's angle after the collision. Whenever the ball moves off screen horizontally, the side it leaves the screen from determines whether the player or computer score increases by one and the round restarts, moving all objects back to their starting positions and setting their velocities to zero. A label in the middle of the screen constantly displays the current player and computer score. When either the player or computer score reaches ten, the scene changes from the game scene to the winning screen scene. The winner of the game is recorded and displayed by a label in the winning screen.
+
 In the newest version of the project with the added difficulties feature branch, the starting scene is the main menu, which allows the player to select a different difficulty before clicking the play button to start a game. The difficulty drop down button stores each difficulty selection as a different index. While in the main menu scene, the ball acceleration and computer paddle delay is constantly changed to match whatever difficulty index is selected. After a game ends, the user can press the "M" key to return to the menu, selected a new difficulty and/or start a new game.
+
+<img width="852" height="1102" alt="Final Pong Flowchart drawio" src="https://github.com/user-attachments/assets/20987dea-ece1-4a62-a5fb-009165cbf127" />
+
 # Roadmap
 Base Features
 
@@ -53,5 +58,6 @@ Additional Features
 
 [ ] A mode where the user controls reverse every time they hit the ball
 
-# Flowchart
-<img width="852" height="1102" alt="Final Pong Flowchart drawio" src="https://github.com/user-attachments/assets/20987dea-ece1-4a62-a5fb-009165cbf127" />
+# Demo
+
+
