@@ -15,7 +15,7 @@ In your terminal, run the following lines of code:
 
 cd ~/Preferred_Path
 
-such as cd~/Desktop
+such as cd ~/Desktop
 
 mkdir “Working Pong Game”
 
@@ -23,7 +23,7 @@ cd “Working Pong Game”
 
 git clone https://github.com/Vyan2008/Pong-Game
 
-In Godot, select Import, then navigate to the “Working Pong Game” folder you just created. Open the folder and select “Pong-Game” as the imported Github folder. After the project opens, click the play button on the top right of the screen to run the game. Close the running window and click the play button again to rerun the game. 
+In Godot, select Import, then navigate to the “Working Pong Game” folder you just created. Open the folder and select “Pong-Game” as the imported Github folder. After the project opens, click the play button on the top right of the screen to run the game.
 
 Examples of Input and Output 
 
